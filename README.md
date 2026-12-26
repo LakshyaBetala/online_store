@@ -1,7 +1,3 @@
-Here’s a **shorter and more concise** version of your README while keeping all essential details:  
-
----
-
 # 🛍️ **Online Shopping Website**  
 
 ## 📌 **Overview**  
@@ -38,5 +34,4 @@ A fully functional eCommerce platform where users can browse, purchase products,
 
 📌 **Future Enhancements:** Payment Integration, AI Recommendations, Live Chat.  
 
-🔗 **Open-source | MIT License | Contributions Welcome!**  
-
+🔗 **Open-source | MIT License | Contributions Welcome!**
